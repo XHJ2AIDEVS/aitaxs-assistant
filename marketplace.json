@@ -1,0 +1,25 @@
+{
+  "name": "AiTaxs 财税插件市场",
+  "description": "由 jacky_zhouxj 维护的财税类 WorkBuddy/CodeBuddy 插件市场",
+  "version": "1.0.0",
+  "author": "jacky_zhouxj",
+  "plugins": [
+    {
+      "name": "aitaxs-assistant",
+      "description": "综合财税 AI 助手，面向个体工商户和小微企业主，提供税额计算、税务政策解读、发票处理、申报提醒和节税建议，内置 H5 可视化交互界面。",
+      "version": "1.1.0",
+      "category": "finance",
+      "keywords": ["税务", "财税", "个税", "增值税", "企业所得税", "发票", "报税", "节税", "个体工商户", "小微企业", "tax", "finance"],
+      "source": {
+        "type": "git",
+        "url": "https://github.com/jacky-XHJ/aitaxs-assistant.git",
+        "branch": "main"
+      },
+      "license": "MIT",
+      "author": {
+        "name": "jacky_zhouxj",
+        "qq": "1817694478"
+      }
+    }
+  ]
+}
