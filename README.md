@@ -22,7 +22,7 @@
 在 WorkBuddy / CodeBuddy 对话框输入：
 
 ```
-/plugin marketplace add https://github.com/jacky-XHJ/aitaxs-assistant.git
+/plugin marketplace add https://github.com/XHJ2AIDEVS/aitaxs-assistant.git
 ```
 
 然后安装插件：
@@ -33,7 +33,7 @@
 
 ### 方式二：本地 zip 安装
 
-1. 下载 [aitaxs-assistant.zip](https://github.com/jacky-XHJ/aitaxs-assistant/releases/latest)
+1. 下载 [aitaxs-assistant.zip](https://github.com/XHJ2AIDEVS/aitaxs-assistant/releases/latest)
 2. 打开 WorkBuddy → 技能市场 → 从本地安装
 3. 选择下载的 zip 文件
 

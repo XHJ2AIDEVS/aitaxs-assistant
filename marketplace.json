@@ -12,7 +12,7 @@
       "keywords": ["税务", "财税", "个税", "增值税", "企业所得税", "发票", "报税", "节税", "个体工商户", "小微企业", "tax", "finance"],
       "source": {
         "type": "git",
-        "url": "https://github.com/jacky-XHJ/aitaxs-assistant.git",
+        "url": "https://github.com/XHJ2AIDEVS/aitaxs-assistant.git",
         "branch": "main"
       },
       "license": "MIT",
